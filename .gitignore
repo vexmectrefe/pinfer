@@ -1,0 +1,11 @@
+chrome-profile/
+chrome-profile-mobile/
+chrome-cdp-mobile/
+chrome-cdp-mobile-*/
+server.pid
+*-check.png
+desktop-final.png
+landing-render.png
+mobile-*.png
+feature-*-check.png
+feature-house-adjusted.png
